@@ -20,7 +20,7 @@ This project analyzes retail sales data to understand sales trends, profit, cust
 ## 📸 Dashboard Preview
 
 ### Page 1
-![Dashboard Page 1](dashboard_page2.png)
+![Dashboard Page 1](dashboard_page1.png)
 
 ### Page 2
 ![Dashboard Page 2](Dashboard_page2.png)
